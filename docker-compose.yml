@@ -1,0 +1,51 @@
+# Interactive resume: https://resume.almasin.work
+# (VPS Caddy -> reverse SSH tunnel -> 127.0.0.1:8092 here). Public, no login.
+services:
+  resume:
+    build: .
+    image: resume
+    container_name: resume
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8092:8000"        # localhost only; the tunnel carries it to the internet
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      DOMAIN: resume.almasin.work
+      FORWARDED_ALLOW_IPS: "*"       # only the tunnel reaches this port; keeps real visitor IPs
+      TZ: America/Chicago
+    volumes:
+      - ./data:/app/data:ro
+
+  # Own tunnel, so a refused port can never take the main tunnel's sites down.
+  # Needs VPS permitlisten 18092 + a Caddy block first. Then start with:
+  #   docker compose --profile public up -d resume-tunnel
+  resume-tunnel:
+    image: home-tunnel
+    container_name: resume-tunnel
+    profiles: [public]
+    network_mode: host
+    restart: always
+    volumes:
+      - ../tunnel/ssh:/ssh:ro
+    command:
+      - ssh
+      - -N
+      - -i
+      - /ssh/id_ed25519
+      - -o
+      - UserKnownHostsFile=/ssh/known_hosts
+      - -o
+      - StrictHostKeyChecking=yes
+      - -o
+      - ServerAliveInterval=30
+      - -o
+      - ServerAliveCountMax=3
+      - -o
+      - ExitOnForwardFailure=yes
+      - -R
+      - 127.0.0.1:18092:127.0.0.1:8092
+      - tunnel@153.75.231.63

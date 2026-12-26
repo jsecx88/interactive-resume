@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-aic-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1.24/dist/aiconnect-elements.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <nav class="topbar" aria-label="Sections">
+    <div class="wrap">
+      <a href="#about">About</a>
+      <a href="#work">Experience</a>
+      <a href="#work-projects">Projects</a>
+      <a href="#toolbox">Skills</a>
+      <a href="#certs">Certifications</a>
+    </div>
+  </nav>
+  <header class="hero">
+    <div class="wrap">
+      <div class="identity">
+        <div id="initials" aria-hidden="true"></div>
+        <div>
+          <h1 id="name">Loading…</h1>
+          <p id="headline"></p>
+        </div>
+      </div>
+      <div id="contact"></div>
+      <button id="mode" type="button" aria-pressed="false">Recruiter Mode: off</button>
+      <p class="hint">Ask the chat button about this resume. It uses your own AI account.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <ul id="stats"></ul>
+    <section id="about"><h2>About</h2><p id="summary" class="lead"></p></section>
+    <section id="work"><h2>Experience</h2><div id="experience" class="timeline"></div></section>
+    <section id="work-projects"><h2>Projects</h2><div id="projects"></div></section>
+    <section id="toolbox"><h2>Technical skills</h2><div id="skills" class="grid"></div></section>
+    <section id="certs"><h2>Certifications and awards</h2><ul id="education" class="grid"></ul></section>
+  </main>
+  <footer>Built with Python, MCP and TensorPass AI Connect</footer>
+  <div id="chat"></div>
+</body>
+</html>

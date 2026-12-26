@@ -1,0 +1,310 @@
+{
+    "name": "Joshua Almasin",
+    "headline": "Systems Administrator | RHCSA",
+    "contact": {
+        "email": "jalmasin@proton.me",
+        "github": "https://github.com/jsecx88"
+    },
+    "summary": "RHCSA-certified Systems Administrator and WebOps Specialist who troubleshoots, recovers, and tunes production websites and the RHEL, Rocky Linux, CentOS, Ubuntu, and Debian servers behind them. Strong in systemd, storage (LVM, NFS, autofs), identity (LDAP, SSSD, PAM), SELinux, firewalld, patching, and backup and recovery. Works every incident to root cause and verifies the fix with a functional test, backed by a self-built KVM lab of 79 break/fix scenarios.",
+    "skills": {
+        "Operating Systems": [
+            "RHEL 8/9",
+            "Rocky Linux",
+            "CentOS",
+            "Ubuntu",
+            "Debian",
+            "Windows Server 2016–2022"
+        ],
+        "System Administration": [
+            "systemd",
+            "cron",
+            "systemd timers",
+            "users",
+            "groups",
+            "sudo",
+            "ACLs",
+            "dnf/yum",
+            "apt",
+            "dnf versionlock",
+            "logrotate",
+            "ulimit"
+        ],
+        "Storage": [
+            "LVM",
+            "VDO",
+            "XFS",
+            "ext4",
+            "NFS",
+            "autofs",
+            "/etc/fstab",
+            "swap",
+            "disk and inode troubleshooting"
+        ],
+        "Identity & Security": [
+            "SELinux",
+            "firewalld",
+            "nftables",
+            "SSH hardening",
+            "fail2ban",
+            "PAM",
+            "faillock",
+            "LDAP",
+            "389 Directory Server",
+            "SSSD",
+            "authselect",
+            "TLS",
+            "SSL",
+            "OpenSSL",
+            "Certbot",
+            "Active Directory",
+            "Group Policy"
+        ],
+        "Networking": [
+            "TCP/IP",
+            "DNS",
+            "DHCP",
+            "nmcli",
+            "ss",
+            "curl",
+            "dig",
+            "routing",
+            "name-resolution troubleshooting",
+            "static addressing",
+            "hosts file",
+            "proxy settings",
+            "network profiles",
+            "Windows Defender Firewall"
+        ],
+        "Automation & Tools": [
+            "Bash",
+            "Python",
+            "Ansible",
+            "Git",
+            "rsync",
+            "KVM",
+            "libvirt",
+            "virsh",
+            "Docker",
+            "Podman"
+        ],
+        "Monitoring & Logging": [
+            "Prometheus",
+            "node_exporter",
+            "PromQL",
+            "promtool",
+            "journald",
+            "rsyslog"
+        ],
+        "Web & Support": [
+            "Apache",
+            "httpd",
+            "Nginx",
+            "PHP-FPM",
+            "MariaDB",
+            "MySQL",
+            "WordPress",
+            "ticketing systems"
+        ],
+        "Help Desk": [
+            "Ticket handling",
+            "P1–P4 triage",
+            "SLA targets",
+            "documenting resolutions",
+            "Windows 10/11",
+            "end-user troubleshooting"
+        ],
+        "Windows Administration": [
+            "local users and groups",
+            "password resets",
+            "account lockouts",
+            "onboarding",
+            "offboarding",
+            "least-privilege audits",
+            "Local Security Policy",
+            "password policy",
+            "UAC"
+        ],
+        "VPN & Remote Access": [
+            "VPN",
+            "L2TP/IPsec",
+            "VPN errors 868, 789, 809",
+            "split and full tunnel",
+            "authentication protocols",
+            "Remote Desktop",
+            "RDP",
+            "RDP permissions and firewall rules"
+        ],
+        "Printing": [
+            "print spooler",
+            "TCP/IP printer ports",
+            "default printers",
+            "driver installation"
+        ],
+        "Files & Shares": [
+            "SMB shares",
+            "NTFS and share permissions",
+            "mapped drives",
+            "Recycle Bin recovery",
+            "robocopy backups with permissions preserved"
+        ],
+        "Endpoint Security": [
+            "unwanted software removal",
+            "browser hijack removal",
+            "malicious scheduled tasks and startup entries",
+            "firewall hardening"
+        ],
+        "Windows Tools": [
+            "Computer Management",
+            "services.msc",
+            "secpol.msc",
+            "regedit",
+            "Task Scheduler",
+            "Task Manager",
+            "Event Viewer",
+            "Windows Update and Features",
+            "PowerShell",
+            "cmd",
+            "Get-LocalUser",
+            "robocopy",
+            "gpresult",
+            "CSV export"
+        ],
+        "Virtualization": [
+            "Windows 11 on KVM/libvirt with virtual TPM",
+            "snapshot-based resets"
+        ]
+    },
+    "experience": [
+        {
+            "role": "WebOps Specialist",
+            "company": "OMG National",
+            "start": "Sep 2026",
+            "end": "Nov 2026",
+            "highlights": [
+                "Troubleshot and resolved production website outages and errors, tracing each issue through the web server, PHP, and database layers to root cause before closing it out.",
+                "Recovered broken and failed websites, restoring files and databases and confirming every page, form, and integration works before handing the site back.",
+                "Optimized website performance and page load speed, removing bottlenecks that slow sites down for visitors and search engines.",
+                "Installed Google Analytics 4 with key event tracking, managed indexing in Google Search Console, and verified LocalBusiness schema markup."
+            ]
+        },
+        {
+            "role": "Web Developer",
+            "company": "OMG National",
+            "start": "Jul 2022",
+            "end": "Sep 2026",
+            "highlights": [
+                "Troubleshot PHP, MySQL, and configuration issues on Apache/Nginx-hosted WordPress servers, and built QC automation that cut ~30 minutes per task."
+            ]
+        },
+        {
+            "role": "Linux Support Technician (Contract)",
+            "company": "NetDynamics LLC",
+            "start": "Dec 2024",
+            "end": "Apr 2025",
+            "highlights": [
+                "Remotely provisioned and configured RHEL/CentOS servers for client environments, standardizing OS baselines across client server builds for consistent, repeatable deployments.",
+                "Hardened server access across client environments with SSH key-based authentication, firewalld/nftables rule sets, and SELinux in enforcing mode.",
+                "Diagnosed and resolved production issues spanning web server, database, and service-level failures, tracing each to root cause and confirming the fix with a functional test, not just a restarted service."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "ServiceDesk VM Labs",
+            "description": "Self-hosted Linux operations lab and simulated break/fix web app (2025 to present). Built with help from Claude Code.",
+            "tech": [
+                "Bash",
+                "Python",
+                "FastAPI",
+                "Sockets",
+                "KVM/libvirt"
+            ],
+            "link": "https://servicedesk.almasin.work",
+            "highlights": [
+                "Built a self-hosted lab on KVM/libvirt (Rocky Linux 9 and Debian 13 VMs with snapshot rollback) where each of 79 support tickets breaks a real system and an automated script verifies the actual fix.",
+                "Resolve production-style incidents end to end: SSH lockouts, SELinux denials, sudo and ACL access, full disks and inode exhaustion, NFS/autofs mounts, LDAP/SSSD logins, broken dnf repos and version locks, failed cron jobs, and backups that cannot restore.",
+                "Recover locked-out servers from the console: root password resets via rd.break/GRUB with SELinux relabel on RHEL and Debian, and account unlocks with faillock and chage.",
+                "Complete 23 timed interview tasks graded by checklist, including LVM, restricted sudo, systemd timers, SELinux, and Prometheus monitoring with a disk alert."
+            ]
+        },
+        {
+            "name": "Interactive Resume",
+            "description": "This site: a resume that visitors can question through their own AI account. Built with help from Claude Code.",
+            "tech": [
+                "Python",
+                "MCP",
+                "JavaScript",
+                "TensorPass AI Connect"
+            ],
+            "link": "",
+            "highlights": [
+                "Python MCP server with read-only tools for searching experience and projects and comparing a job posting with the resume.",
+                "Recruiter Mode that directs the chat to report matches with evidence and list gaps.",
+                "Input size limits, per-visitor rate limiting and origin checks on the tool endpoint."
+            ]
+        },
+        {
+            "name": "Woo Fake Reviews",
+            "description": "WordPress plugin that generates fake product reviews for WooCommerce stores.",
+            "tech": [
+                "PHP",
+                "WordPress",
+                "WooCommerce",
+                "Composer"
+            ],
+            "link": "https://github.com/jsecx88/woo_fake_reviews_plugin",
+            "highlights": [
+                "Admin settings page to create reviews for one product or every product, or to import them from a CSV file.",
+                "Optional daily scheduled review using WP-Cron, and one-click removal of generated reviews.",
+                "Object-oriented PHP with namespaces and PSR-4 autoloading."
+            ]
+        },
+        {
+            "name": "Yelp Review Scraper",
+            "description": "Python script that collects a business's reviews from Yelp.",
+            "tech": [
+                "Python",
+                "requests",
+                "lxml",
+                "XPath"
+            ],
+            "link": "https://github.com/jsecx88/yelp-api",
+            "highlights": [
+                "Pages through a business's review listing and extracts reviewer name, rating, review text and date with XPath.",
+                "Outputs the results as JSON."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "certification": "Red Hat Certified System Administrator (RHCSA)",
+            "issued": "2025"
+        },
+        {
+            "certification": "CompTIA A+",
+            "issued": ""
+        },
+        {
+            "certification": "Nokia Responsible Disclosure Hall of Fame: recognized for identifying and ethically reporting critical security vulnerabilities",
+            "issued": "Nov 2019"
+        }
+    ],
+    "stats": [
+        {
+            "value": "RHCSA",
+            "label": "Red Hat certified"
+        },
+        {
+            "value": "79",
+            "label": "break/fix lab scenarios"
+        },
+        {
+            "value": "2022",
+            "label": "started in web development"
+        },
+        {
+            "value": "~30 min",
+            "label": "saved per task by QC automation"
+        }
+    ]
+}
