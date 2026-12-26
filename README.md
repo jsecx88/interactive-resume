@@ -117,3 +117,9 @@ Just edit data/resume.json. The server reads it on every request, so changes app
 - Python 3.13, MCP, Starlette, Uvicorn
 - TensorPass AI Connect (client-side web component)
 - Docker, Docker Compose
+
+## About This Project
+
+This project was built with the help of AI, but every piece was carefully reviewed and tested
+to make sure it works as intended. The AI assisted with writing code, structure, and suggestions —
+all logic, security decisions, and final results were verified by hand.
